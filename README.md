@@ -1,5 +1,6 @@
-﻿
 # Movie Recommendation System
+
+> **Status: paused.** Data cleaning, database design and loading are done. Analysis and the recommendation model are not started yet.
 
 This project aims to develop a movie recommendation system by collecting, cleaning, and storing movie-related data for further analysis and processing.
 
@@ -68,9 +69,3 @@ table movie_genres {
 - **PostgreSQL**: Relational database management.
 - **SQLAlchemy**: Database ORM for data loading.
 - **Pandas**: Data cleaning and transformation.
-
----
-
-Feel free to contribute or suggest improvements to the current progress!
-
-
